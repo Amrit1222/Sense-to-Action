@@ -1,0 +1,10 @@
+streamlit==1.39.0
+gTTS==2.3.2
+pygame==2.5.0
+Pillow==9.5.0  # Use a stable version that works with most environments
+SpeechRecognition==3.8.1
+
+
+gradio
+speechrecognition
+gtts
